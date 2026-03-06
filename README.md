@@ -25,7 +25,7 @@
 ## 📱 Arkiv – CIS228 Expo App
 
 ### 📖 Project Description
-**Arkiv** is a simple mobile application built using **Expo and React Native** for the CIS 228. The name **Arkiv** comes from the word *archive*, representing a place where information, notes, or tasks can be stored and organized. 
+**Arkiv** is a simple mobile application built using **Expo and React Native** for CIS 228. The name **Arkiv** comes from the word *archive*, representing a place where information, notes, or tasks can be stored and organized. 
 
 The purpose of this project is to practice the fundamentals of mobile application development, including creating components, displaying content on the screen, and running an app using the Expo development environment. This project demonstrates how developers can build and test a basic mobile app using modern JavaScript tools.
 
